@@ -19,8 +19,38 @@ Static website ready for GitHub Pages.
 - Pin 08 → `/wedding-guest-hair-makeup/`
 - Pin 09 → `/es/peinados-navidenos-faciles/`
 - Pin 10 → `/es/maquillaje-navideno-paso-a-paso/`
+- Pin 11 → `/easy-hairstyles-long-hair/`
+- Pin 12 → `/ponytail-hairstyles-work/`
+- Pin 13 → `/braid-hairstyles-beginners/`
+- Pin 14 → `/natural-makeup-look/`
+- Pin 15 → `/smoky-eye-makeup-tutorial/`
+- Pin 16 → `/almond-nail-designs/`
+- Pin 17 → `/french-tip-nails-tutorial/`
+- Pin 18 → `/cozy-sweater-outfits/`
+- Pin 19 → `/es/peinados-cabello-largo/`
+- Pin 20 → `/es/unas-almendradas/`
+- Pin 21 → `/christmas-party-hairstyles/`
+- Pin 22 → `/curly-hairstyles-beginners/`
+- Pin 23 → `/half-up-half-down-hairstyles/`
+- Pin 24 → `/bun-hairstyles/`
+- Pin 25 → `/quick-hairstyles-busy-mornings/`
+- Pin 26 → `/wavy-hairstyles-medium-hair/`
+- Pin 27 → `/elegant-updos-weddings-parties/`
+- Pin 28 → `/christmas-makeup-look/`
+- Pin 29 → `/makeup-mistakes-to-avoid/`
+- Pin 30 → `/glitter-eyeshadow-tutorial/`
+- Pin 31 → `/red-lipstick-makeup-look/`
+- Pin 32 → `/new-years-eve-makeup-2027/`
+- Pin 33 → `/christmas-nail-designs-2026/`
+- Pin 34 → `/short-nail-designs/`
+- Pin 35 → `/glitter-nails-tutorial/`
+- Pin 36 → `/coffin-nail-designs/`
+- Pin 37 → `/christmas-party-outfits/`
+- Pin 38 → `/new-years-eve-outfits-2027/`
+- Pin 39 → `/es/peinados-fiesta-navidad/`
+- Pin 40 → `/es/unas-navidenas-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
 ## Ads
-Ad placement copies Edward's womencasualchic.github.io layout: each guide page has three centered 300x250 slots (after the title, after the hero image, after Related Guides), and the homepage inserts one ad grid cell after every 4 guide cards plus one centered slot after the grid. Slots currently show house ads (our own images) linking to guides. To run real ads, replace a slot's link with your affiliate link or replace the whole `.ad-slot` block with your ad network code (e.g. AdSense needs your publisher ID and site approval).
+Ad placement copies Edward's womencasualchic.github.io layout: each guide page has three centered 300x250 slots (after the title, after the hero image, after Related Guides), and the homepage inserts one ad grid cell after every 4 guide cards plus one centered slot after the grid. Slots run Edward's Adsterra 300x250 banner code (same zone key as womencasualchic.github.io) so ads show the same way as on that site. If Adsterra does not fill a slot, a house ad with our own image appears instead of a blank gap. Important: add womenhairstyes.github.io as a website in the Adsterra account (and create/assign a 300x250 zone for it) so ads serve reliably and earnings credit correctly on the new domain; then replace the key in build_website.py if Adsterra issues a different key for this domain.
