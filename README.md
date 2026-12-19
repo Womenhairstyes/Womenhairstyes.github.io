@@ -49,6 +49,26 @@ Static website ready for GitHub Pages.
 - Pin 38 → `/new-years-eve-outfits-2027/`
 - Pin 39 → `/es/peinados-fiesta-navidad/`
 - Pin 40 → `/es/unas-navidenas-paso-a-paso/`
+- Pin 41 → `/new-years-eve-hairstyles/`
+- Pin 42 → `/hollywood-waves-hairstyles/`
+- Pin 43 → `/hairstyles-thin-hair/`
+- Pin 44 → `/braided-hairstyles-christmas/`
+- Pin 45 → `/short-hairstyles-over-50/`
+- Pin 46 → `/hairstyles-round-faces/`
+- Pin 47 → `/vamp-romantic-hairstyles/`
+- Pin 48 → `/frosty-disco-makeup/`
+- Pin 49 → `/kohl-smoky-eye/`
+- Pin 50 → `/makeup-over-50/`
+- Pin 51 → `/jelly-blush-tutorial/`
+- Pin 52 → `/five-minute-makeup/`
+- Pin 53 → `/black-cherry-nails/`
+- Pin 54 → `/cat-eye-manicure-tutorial/`
+- Pin 55 → `/new-years-eve-nails-2027/`
+- Pin 56 → `/elegant-short-christmas-nails/`
+- Pin 57 → `/sequin-dress-outfits/`
+- Pin 58 → `/winter-date-night-outfits/`
+- Pin 59 → `/es/unas-elegantes-navidad/`
+- Pin 60 → `/es/maquillaje-ano-nuevo/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
