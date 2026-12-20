@@ -69,6 +69,26 @@ Static website ready for GitHub Pages.
 - Pin 58 → `/winter-date-night-outfits/`
 - Pin 59 → `/es/unas-elegantes-navidad/`
 - Pin 60 → `/es/maquillaje-ano-nuevo/`
+- Pin 61 → `/last-minute-christmas-eve-hairstyles/`
+- Pin 62 → `/haircuts-2027/`
+- Pin 63 → `/winter-hair-colors/`
+- Pin 64 → `/hairstyles-over-60/`
+- Pin 65 → `/hairstyles-thick-hair/`
+- Pin 66 → `/french-braid-hairstyles/`
+- Pin 67 → `/party-hairstyles-medium-hair/`
+- Pin 68 → `/christmas-eve-makeup/`
+- Pin 69 → `/winter-makeup-trends-2027/`
+- Pin 70 → `/soft-glam-makeup/`
+- Pin 71 → `/winter-lipstick-shades/`
+- Pin 72 → `/winged-eyeliner-tutorial/`
+- Pin 73 → `/christmas-eve-nails/`
+- Pin 74 → `/winter-nail-colors-2027/`
+- Pin 75 → `/french-manicure-tutorial/`
+- Pin 76 → `/square-nail-designs/`
+- Pin 77 → `/christmas-eve-outfits/`
+- Pin 78 → `/winter-wedding-guest-outfits/`
+- Pin 79 → `/es/peinados-nochebuena/`
+- Pin 80 → `/es/maquillaje-elegante-navidad/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
