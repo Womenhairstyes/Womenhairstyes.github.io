@@ -89,6 +89,26 @@ Static website ready for GitHub Pages.
 - Pin 78 → `/winter-wedding-guest-outfits/`
 - Pin 79 → `/es/peinados-nochebuena/`
 - Pin 80 → `/es/maquillaje-elegante-navidad/`
+- Pin 81 → `/christmas-hairstyles-long-hair/`
+- Pin 82 → `/christmas-dinner-hairstyles/`
+- Pin 83 → `/winter-hairstyles-short-hair-2027/`
+- Pin 84 → `/ponytail-hairstyles-parties/`
+- Pin 85 → `/curly-hairstyles-christmas-new-year/`
+- Pin 86 → `/christmas-eve-updos/`
+- Pin 87 → `/hairstyles-over-40/`
+- Pin 88 → `/christmas-dinner-makeup/`
+- Pin 89 → `/glitter-makeup-looks-christmas-new-year/`
+- Pin 90 → `/red-lipstick-christmas/`
+- Pin 91 → `/winter-wedding-makeup/`
+- Pin 92 → `/eyebrow-tutorial-beginners/`
+- Pin 93 → `/red-christmas-nails-2026/`
+- Pin 94 → `/gold-nail-designs-christmas-new-year/`
+- Pin 95 → `/almond-french-nails-tutorial/`
+- Pin 96 → `/short-christmas-nails-beginners/`
+- Pin 97 → `/christmas-dinner-outfits/`
+- Pin 98 → `/winter-party-dresses-2027/`
+- Pin 99 → `/es/peinados-navidad-paso-a-paso/`
+- Pin 100 → `/es/maquillaje-navidad-glam-dorado/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
