@@ -109,6 +109,26 @@ Static website ready for GitHub Pages.
 - Pin 98 → `/winter-party-dresses-2027/`
 - Pin 99 → `/es/peinados-navidad-paso-a-paso/`
 - Pin 100 → `/es/maquillaje-navidad-glam-dorado/`
+- Pin 101 → `/christmas-eve-morning-hairstyles/`
+- Pin 102 → `/new-years-eve-ponytails-updos-2027/`
+- Pin 103 → `/hairstyles-fine-hair-winter-2027/`
+- Pin 104 → `/braided-hairstyles-new-years-eve/`
+- Pin 105 → `/hairstyles-square-faces/`
+- Pin 106 → `/medium-length-hairstyles-january-2027/`
+- Pin 107 → `/hairstyles-hair-bows-christmas-new-year/`
+- Pin 108 → `/last-minute-christmas-makeup-15-minutes/`
+- Pin 109 → `/new-years-eve-glitter-makeup-2027/`
+- Pin 110 → `/winter-blush-looks/`
+- Pin 111 → `/makeup-hooded-eyes/`
+- Pin 112 → `/january-2027-makeup-looks/`
+- Pin 113 → `/last-minute-christmas-nails/`
+- Pin 114 → `/silver-chrome-nail-designs-new-years-eve-2027/`
+- Pin 115 → `/ombre-nails-tutorial/`
+- Pin 116 → `/january-2027-nail-designs/`
+- Pin 117 → `/christmas-day-outfits-at-home/`
+- Pin 118 → `/new-years-eve-party-outfits-2027/`
+- Pin 119 → `/es/peinados-ano-nuevo-paso-a-paso/`
+- Pin 120 → `/es/unas-ano-nuevo-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
