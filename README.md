@@ -169,6 +169,26 @@ Static website ready for GitHub Pages.
 - Pin 158 → `/new-years-eve-outfits-over-40/`
 - Pin 159 → `/es/unas-navidad-ano-nuevo-paso-a-paso/`
 - Pin 160 → `/es/peinados-2027-paso-a-paso/`
+- Pin 161 → `/new-years-eve-hairstyles-medium-hair-2027/`
+- Pin 162 → `/hairstyles-curly-hair-new-year-2027/`
+- Pin 163 → `/sleek-hairstyles-new-years-eve-2027/`
+- Pin 164 → `/hairstyles-diamond-faces/`
+- Pin 165 → `/ponytail-hairstyles-winter-parties-2027/`
+- Pin 166 → `/hairstyles-january-2027-work-school/`
+- Pin 167 → `/hairstyles-claw-clips-winter-2027/`
+- Pin 168 → `/new-years-eve-smoky-eye-makeup/`
+- Pin 169 → `/red-lipstick-looks-winter-2027/`
+- Pin 170 → `/makeup-blue-eyes-winter-2027/`
+- Pin 171 → `/makeup-looks-new-years-eve-photos-2027/`
+- Pin 172 → `/glitter-eyeliner-makeup-new-year-2027/`
+- Pin 173 → `/confetti-nail-designs-new-years-eve-2027/`
+- Pin 174 → `/french-nail-designs-january-2027/`
+- Pin 175 → `/press-on-nails-at-home-tutorial/`
+- Pin 176 → `/almond-nail-designs-winter-2027/`
+- Pin 177 → `/new-years-eve-outfits-over-50/`
+- Pin 178 → `/cozy-winter-outfits-january-2027/`
+- Pin 179 → `/es/maquillaje-brillante-2027-paso-a-paso/`
+- Pin 180 → `/es/unas-enero-2027-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
