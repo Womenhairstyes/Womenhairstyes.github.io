@@ -189,6 +189,26 @@ Static website ready for GitHub Pages.
 - Pin 178 → `/cozy-winter-outfits-january-2027/`
 - Pin 179 → `/es/maquillaje-brillante-2027-paso-a-paso/`
 - Pin 180 → `/es/unas-enero-2027-paso-a-paso/`
+- Pin 181 → `/easy-hairstyles-for-beginners-2027/`
+- Pin 182 → `/hairstyles-curtain-bangs-2027/`
+- Pin 183 → `/glam-hairstyles-new-years-eve-photos-2027/`
+- Pin 184 → `/hairstyles-long-faces/`
+- Pin 185 → `/hairstyles-hide-unwashed-hair-winter-2027/`
+- Pin 186 → `/hairstyles-with-layers-new-year-2027/`
+- Pin 187 → `/hairstyles-gold-hair-accessories-new-year-2027/`
+- Pin 188 → `/new-years-eve-makeup-beginners/`
+- Pin 189 → `/makeup-looks-green-eyes-winter-2027/`
+- Pin 190 → `/five-minute-everyday-makeup-january-2027/`
+- Pin 191 → `/contour-looks-beginners-winter-2027/`
+- Pin 192 → `/makeup-brown-eyes-winter-2027/`
+- Pin 193 → `/midnight-nail-designs-new-years-eve-2027/`
+- Pin 194 → `/stiletto-nail-designs-january-2027/`
+- Pin 195 → `/acrylic-nails-at-home-tutorial/`
+- Pin 196 → `/pearl-nail-designs-winter-2027/`
+- Pin 197 → `/winter-outfits-with-skirts-january-2027/`
+- Pin 198 → `/cozy-new-years-eve-outfits-night-at-home-2027/`
+- Pin 199 → `/es/maquillaje-ano-nuevo-2027-paso-a-paso/`
+- Pin 200 → `/es/peinados-elegantes-ano-nuevo-2027-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
