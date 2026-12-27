@@ -209,6 +209,26 @@ Static website ready for GitHub Pages.
 - Pin 198 → `/cozy-new-years-eve-outfits-night-at-home-2027/`
 - Pin 199 → `/es/maquillaje-ano-nuevo-2027-paso-a-paso/`
 - Pin 200 → `/es/peinados-elegantes-ano-nuevo-2027-paso-a-paso/`
+- Pin 201 → `/easy-hairstyles-women-try-2027/`
+- Pin 202 → `/hairstyles-shoulder-length-hair-2027/`
+- Pin 203 → `/hairstyles-new-years-eve-dinner-2027/`
+- Pin 204 → `/hairstyles-side-parts-2027/`
+- Pin 205 → `/low-maintenance-hairstyles-busy-women-2027/`
+- Pin 206 → `/updos-new-years-eve-2027/`
+- Pin 207 → `/hairstyles-long-hair-january-2027/`
+- Pin 208 → `/new-years-eve-party-makeup-15-minutes/`
+- Pin 209 → `/makeup-looks-hazel-eyes-winter-2027/`
+- Pin 210 → `/soft-glam-makeup-new-years-eve-2027/`
+- Pin 211 → `/highlighter-looks-winter-parties-2027/`
+- Pin 212 → `/makeup-oily-skin-winter-2027/`
+- Pin 213 → `/champagne-nail-designs-new-years-eve-2027/`
+- Pin 214 → `/square-nail-designs-january-2027/`
+- Pin 215 → `/builder-gel-nails-at-home-tutorial/`
+- Pin 216 → `/minimalist-nail-designs-january-2027/`
+- Pin 217 → `/new-years-eve-dresses-women-2027/`
+- Pin 218 → `/winter-outfits-jeans-january-2027/`
+- Pin 219 → `/es/peinados-trenzas-2027-paso-a-paso/`
+- Pin 220 → `/es/unas-francesas-enero-2027-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
