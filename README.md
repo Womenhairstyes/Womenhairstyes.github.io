@@ -249,6 +249,26 @@ Static website ready for GitHub Pages.
 - Pin 238 → `/january-2027-work-outfits-women/`
 - Pin 239 → `/es/maquillaje-natural-enero-2027/`
 - Pin 240 → `/es/peinados-faciles-enero-2027/`
+- Pin 241 → `/bob-hairstyles-women-2027/`
+- Pin 242 → `/hairstyles-ribbons-new-year-2027/`
+- Pin 243 → `/hairstyles-straight-hair-winter-2027/`
+- Pin 244 → `/wavy-hairstyles-long-hair-2027/`
+- Pin 245 → `/hairstyles-new-years-day-2027/`
+- Pin 246 → `/hairstyles-women-over-50-2027/`
+- Pin 247 → `/hairstyles-scarves-winter-2027/`
+- Pin 248 → `/makeup-new-years-eve-dinner-2027/`
+- Pin 249 → `/eyeliner-looks-winter-parties-2027/`
+- Pin 250 → `/makeup-combination-skin-winter-2027/`
+- Pin 251 → `/lipstick-looks-january-2027/`
+- Pin 252 → `/makeup-freckles-winter-2027/`
+- Pin 253 → `/glitter-nails-new-years-eve-2027/`
+- Pin 254 → `/oval-nails-january-2027/`
+- Pin 255 → `/poly-gel-nails-home-tutorial/`
+- Pin 256 → `/blue-nails-january-2027/`
+- Pin 257 → `/winter-outfits-boots-january-2027/`
+- Pin 258 → `/new-years-day-outfits-women-2027/`
+- Pin 259 → `/maquillaje-ojos-marrones-paso-a-paso/`
+- Pin 260 → `/peinados-mono-2027-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
