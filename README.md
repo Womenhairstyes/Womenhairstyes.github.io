@@ -309,6 +309,26 @@ Static website ready for GitHub Pages.
 - Pin 298 → `/january-outfits-cold-days-2027/`
 - Pin 299 → `/maquillaje-esta-noche-paso-a-paso/`
 - Pin 300 → `/peinados-esta-noche-paso-a-paso/`
+- Pin 301 → `/fresh-start-hairstyles-january-1-2027/`
+- Pin 302 → `/hairstyles-headbands-january-2027/`
+- Pin 303 → `/pixie-hairstyles-women-2027/`
+- Pin 304 → `/heatless-hairstyles-january-2027/`
+- Pin 305 → `/hairstyles-winter-walks-gym-days-2027/`
+- Pin 306 → `/twisted-hairstyles-january-2027/`
+- Pin 307 → `/hairstyles-bangs-january-2027/`
+- Pin 308 → `/fresh-new-years-day-makeup-step-by-step/`
+- Pin 309 → `/concealer-winter-2027-step-by-step/`
+- Pin 310 → `/winter-makeup-looks-work-2027/`
+- Pin 311 → `/makeup-glasses-january-2027-step-by-step/`
+- Pin 312 → `/powder-setting-makeup-winter-2027/`
+- Pin 313 → `/new-year-nail-designs-january-1-2027/`
+- Pin 314 → `/nude-nail-designs-january-2027/`
+- Pin 315 → `/hard-gel-nails-home-tutorial/`
+- Pin 316 → `/green-nail-designs-january-2027/`
+- Pin 317 → `/cozy-new-years-day-outfits-home-2027/`
+- Pin 318 → `/january-outfits-cardigans-2027/`
+- Pin 319 → `/maquillaje-fresco-1-enero-paso-a-paso/`
+- Pin 320 → `/peinados-frescos-1-enero-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
