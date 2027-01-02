@@ -329,6 +329,26 @@ Static website ready for GitHub Pages.
 - Pin 318 → `/january-outfits-cardigans-2027/`
 - Pin 319 → `/maquillaje-fresco-1-enero-paso-a-paso/`
 - Pin 320 → `/peinados-frescos-1-enero-paso-a-paso/`
+- Pin 321 → `/hairstyles-curly-hair-january-2027/`
+- Pin 322 → `/ponytail-hairstyles-january-workouts-2027/`
+- Pin 323 → `/braided-hairstyles-january-2027/`
+- Pin 324 → `/hairstyles-medium-hair-january-2027/`
+- Pin 325 → `/updo-hairstyles-january-events-2027/`
+- Pin 326 → `/hairstyles-women-over-40-january-2027/`
+- Pin 327 → `/hairstyles-scarves-january-2027/`
+- Pin 328 → `/everyday-makeup-january-2027-step-by-step/`
+- Pin 329 → `/nude-lip-looks-january-2027/`
+- Pin 330 → `/eyebrow-makeup-january-2027-step-by-step/`
+- Pin 331 → `/contour-highlight-looks-winter-2027/`
+- Pin 332 → `/makeup-oily-skin-january-2027-step-by-step/`
+- Pin 333 → `/almond-nail-designs-january-2027/`
+- Pin 334 → `/ombre-nail-designs-january-2027/`
+- Pin 335 → `/biab-nails-home-tutorial/`
+- Pin 336 → `/red-nail-designs-winter-2027/`
+- Pin 337 → `/casual-january-2027-outfits-weekends/`
+- Pin 338 → `/elegant-january-2027-outfits-dinners/`
+- Pin 339 → `/maquillaje-suave-enero-paso-a-paso/`
+- Pin 340 → `/peinados-recogidos-enero-paso-a-paso/`
 
 Product mentions are generic categories. Add your own affiliate/shop links in the product boxes before promoting. Some images are AI-generated illustrations; keep Pinterest's AI-generated content disclosure ticked when publishing pins.
 
